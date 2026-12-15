@@ -1,4 +1,4 @@
-# 🤖 Enterprise Multi-Agent Customer Support System
+# Enterprise Multi-Agent Customer Support System
 
 **Project Guide | AI-Powered Customer Support Automation**
 
